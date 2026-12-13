@@ -8,7 +8,7 @@
 
 ## Research interests 
 
-🤯 My current research interest is in RAG, AI Agent.
+🤯 My current research interest is in AI Agent.
 
 🤯 I'm also interested in computer systems, computer vision and LLM model compression. ⚙️
 
