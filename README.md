@@ -1,6 +1,6 @@
 ## About me 
 
-🤖 I am now a Data Science PhD student in City University of Hong Kong.
+🤖 I am now a Data Science PhD student in City University of Hong Kong and Shenzhen Loop Area Institute.
 
 🤖 I got my MSc of DCAI(data centric ai) from Hong Kong University of Science and Technology(Guangzhou).
 
@@ -10,7 +10,7 @@
 
 🤯 My current research interest is in AI Agent.
 
-🤯 I'm also interested in computer systems, computer vision and LLM model compression. ⚙️
+🤯 I'm also interested in computer systems, computer vision and model compression. ⚙️
 
 ## Life quote
 
